@@ -1,6 +1,5 @@
 # Client Documentation (React.js)
 
-![dasd](https://drive.google.com/file/d/10sDz-GfZIMa_dJum8HAAilWXygv7_dse/view?usp=drive_link)
 
 This section covers the client-side documentation for the Ecommerce project, which is built using React.js and redux-toolkit for state management.
 
