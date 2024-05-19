@@ -42,7 +42,6 @@ Follow these steps to set up the project locally:
 ```
 
 # ScreenShots :
-![Screenshot from 2024-05-19 01-19-02](https://github.com/navinujuri/eComm-Assignment/assets/120625537/26a7b9ac-3bd0-443b-a471-72d1949f374f)
 ![Screenshot from 2024-05-19 01-19-16](https://github.com/navinujuri/eComm-Assignment/assets/120625537/c5d8f8db-557d-47a7-aa2b-173851c13a19)
 ![Screenshot from 2024-05-19 01-19-55](https://github.com/navinujuri/eComm-Assignment/assets/120625537/2d0f14f4-81fe-4a21-b76a-8ab62202764b)
 ![Screenshot from 2024-05-19 01-20-06](https://github.com/navinujuri/eComm-Assignment/assets/120625537/4554d6a4-07c3-4451-8bb9-52dccab46c79)
