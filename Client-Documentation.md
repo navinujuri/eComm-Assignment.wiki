@@ -41,6 +41,14 @@ Follow these steps to set up the project locally:
   npm start
 ```
 
+## Run TEST :
+ ```bash
+  npm test 
+or
+npm run test
+```
+
+
 # ScreenShots :
 ![Screenshot from 2024-05-19 01-20-06](https://github.com/navinujuri/eComm-Assignment/assets/120625537/4554d6a4-07c3-4451-8bb9-52dccab46c79)
 ![Screenshot from 2024-05-19 01-19-16](https://github.com/navinujuri/eComm-Assignment/assets/120625537/c5d8f8db-557d-47a7-aa2b-173851c13a19)
