@@ -1,15 +1,7 @@
-# GUIDE to setup e-commerence Project service 
+# Ecommerce Project Documentation
 
-## Overview
-This is an e-commerence Project Service App with CRUD APIs for product written in ExpressJs. Used AWS S3 for storage.
+Welcome to the documentation for the Ecommerce project. This wiki provides detailed information on setting up, configuring, and using both the client (React.js) and server (Express.js) parts of the project.
 
 ## Table of Contents
-- [Getting Started](Getting-Started)
-- [Installation](Installation)
-- [Usage](Usage)
-- [Configuration](Configuration)
-- [API Documentation](API-Documentation)
-
-
-## License
-Mention the license under which the project is distributed. For example, MIT License.
+- [Client Documentation](Client-Documentation)
+- [Server Documentation](Server-Documentation)
