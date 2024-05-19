@@ -1,7 +1,7 @@
-# Project Name
+# GUIDE to setup e-commerence Project service 
 
 ## Overview
-This is an e-commerence Project Serve App with CRUD APIs for product written in ExpressJs. Used AWS S3 for storage.
+This is an e-commerence Project Service App with CRUD APIs for product written in ExpressJs. Used AWS S3 for storage.
 
 ## Table of Contents
 - [Getting Started](Getting-Started)
