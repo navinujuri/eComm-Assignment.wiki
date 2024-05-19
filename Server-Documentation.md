@@ -76,7 +76,7 @@ The API provides endpoints for managing products, users, orders, and file upload
 - **PUT /api/products/:id**: Update an existing product.
 - **DELETE /api/products/:id**: Delete a product by ID.
 
-###postmanCOllection :
+## postman collection :
 [eComm.postman_collection.json](https://github.com/navinujuri/eComm-Assignment/files/15367591/eComm.postman_collection.json)
 
 
