@@ -80,8 +80,14 @@ The API provides endpoints for managing products, users, orders, and file upload
 
 For detailed request and response formats, refer to the Swagger documentation available at `/api-docs`.
 
+![Screenshot from 2024-05-19 01-16-49](https://github.com/navinujuri/eComm-Assignment/assets/120625537/cff045bf-ce1e-4436-a9d6-74bba6ba91b1)
+![Screenshot from 2024-05-19 01-16-54](https://github.com/navinujuri/eComm-Assignment/assets/120625537/84c54cd7-bbbc-4be2-af40-b0bfc059e734)
+![Screenshot from 2024-05-19 01-17-08](https://github.com/navinujuri/eComm-Assignment/assets/120625537/1d3548c3-3be4-4cff-9e53-18e0c40e7bd8)
+![Screenshot from 2024-05-19 01-17-13](https://github.com/navinujuri/eComm-Assignment/assets/120625537/ba33918c-5217-40df-9ae7-5ecb8e5653b8)
+![Screenshot from 2024-05-19 01-17-19](https://github.com/navinujuri/eComm-Assignment/assets/120625537/3e56953a-7bac-4705-af51-989ea938b2ce)
 
 
 
 ## License
+
 Mention the license under which the project is distributed. For example, MIT License.
