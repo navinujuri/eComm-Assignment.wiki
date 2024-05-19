@@ -31,15 +31,15 @@ Follow these steps to set up the project locally:
    git pull origin client
 
 
-2. Install dependencies:
+4. Install dependencies:
    ```bash
     npm i
 
 
-## Running Server
+## Running Server :
+ ```bash
+  npm start
 
-```bash
-npm start
 
 ## ScreenShots :
 
