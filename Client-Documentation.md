@@ -4,5 +4,3 @@ This section covers the client-side documentation for the Ecommerce project, whi
 
 ## Table of Contents
 - [Getting Started](Client-Getting-Started)
-- [Usage](Client-Usage)
-- [Configuration](Client-Configuration)
