@@ -43,9 +43,9 @@ npm start
 
 ## ScreenShots :
 
-![Screenshot from 2024-05-19 01-19-02](https://github.com/navinujuri/eComm-Assignment/assets/120625537/165430db-a601-42ff-84c5-117ab5a123e8)
-![Screenshot from 2024-05-19 01-19-16](https://github.com/navinujuri/eComm-Assignment/assets/120625537/40d5eac6-9a9c-4331-9d80-45b07909bc8e)
-![Screenshot from 2024-05-19 01-19-55](https://github.com/navinujuri/eComm-Assignment/assets/120625537/1f363053-0b3c-4dfe-9299-317a35e07f2d)
-![Screenshot from 2024-05-19 01-20-06](https://github.com/navinujuri/eComm-Assignment/assets/120625537/5561aa67-79b5-4cdc-a618-5cf30d38f05e)
-![Screenshot from 2024-05-19 01-20-13](https://github.com/navinujuri/eComm-Assignment/assets/120625537/f24873f4-dd81-4d69-b2da-864ac1e60828)
 
+![Screenshot from 2024-05-19 01-19-02](https://github.com/navinujuri/eComm-Assignment/assets/120625537/26a7b9ac-3bd0-443b-a471-72d1949f374f)
+![Screenshot from 2024-05-19 01-19-16](https://github.com/navinujuri/eComm-Assignment/assets/120625537/c5d8f8db-557d-47a7-aa2b-173851c13a19)
+![Screenshot from 2024-05-19 01-19-55](https://github.com/navinujuri/eComm-Assignment/assets/120625537/2d0f14f4-81fe-4a21-b76a-8ab62202764b)
+![Screenshot from 2024-05-19 01-20-06](https://github.com/navinujuri/eComm-Assignment/assets/120625537/4554d6a4-07c3-4451-8bb9-52dccab46c79)
+![Screenshot from 2024-05-19 01-20-13](https://github.com/navinujuri/eComm-Assignment/assets/120625537/ea866de0-e751-418e-b3d3-8568fb239ab5)
