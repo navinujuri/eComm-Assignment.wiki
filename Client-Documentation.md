@@ -2,6 +2,7 @@
 
 This section covers the client-side documentation for the Ecommerce project, which is built using React.js and redux-toolkit for state management.
 
+
 # Getting Started
 
 ## Prerequisites
