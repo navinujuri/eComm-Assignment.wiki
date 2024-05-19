@@ -81,6 +81,8 @@ The API provides endpoints for managing products, users, orders, and file upload
 
 
 For detailed request and response formats, refer to the Swagger documentation available at `/api-docs`.
+
+## screenShots :
 ![Screenshot from 2024-05-19 01-20-13](https://github.com/navinujuri/eComm-Assignment/assets/120625537/5ee993e0-d189-456b-9dc9-1265a21be5c7)
 ![Screenshot from 2024-05-19 01-16-49](https://github.com/navinujuri/eComm-Assignment/assets/120625537/cff045bf-ce1e-4436-a9d6-74bba6ba91b1)
 ![Screenshot from 2024-05-19 01-16-54](https://github.com/navinujuri/eComm-Assignment/assets/120625537/84c54cd7-bbbc-4be2-af40-b0bfc059e734)
